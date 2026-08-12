@@ -25,23 +25,7 @@
 <!--                    MAIN BADGES                         -->
 <!-- ===================================================== -->
 
-<p align="center">
-
-[![LINKEDIN](https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/suriya-u-s/)
-
-[![GITHUB](https://img.shields.io/badge/GITHUB-FOLLOW-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Suriya-Data-Analyst)
-
-[![EMAIL](https://img.shields.io/badge/EMAIL-CONTACT-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:u.s.suriya98@gmail.com)
-
-[![PROJECTS](https://img.shields.io/badge/PROJECTS-EXPLORE-6C63FF?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Suriya-Data-Analyst?tab=repositories)
-
-[![RESUME](https://img.shields.io/badge/RESUME-VIEW-00B894?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](./Suriya-U-S-Resume.pdf)
-
-[![LET'S CONNECT](https://img.shields.io/badge/LET'S%20CONNECT-GET%20IN%20TOUCH-FF8C00?style=for-the-badge&logo=handshake&logoColor=white)](https://www.linkedin.com/in/suriya-u-s/)
-
-</p>
-
-<br>
+<p align="center"><a href="https://www.linkedin.com/in/suriya-u-s/" target="_blank"><img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>&nbsp;&nbsp;<a href="https://github.com/Suriya-Data-Analyst" target="_blank"><img src="https://img.shields.io/badge/GITHUB-FOLLOW-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>&nbsp;&nbsp;<a href="mailto:u.s.suriya98@gmail.com"><img src="https://img.shields.io/badge/EMAIL-CONTACT-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>&nbsp;&nbsp;<a href="https://github.com/Suriya-Data-Analyst?tab=repositories" target="_blank"><img src="https://img.shields.io/badge/PROJECTS-EXPLORE-6F42C1?style=for-the-badge&logo=github&logoColor=white" alt="Projects"></a>&nbsp;&nbsp;<a href="./Suriya_Data_Analyst_Resume.pdf" target="_blank"><img src="https://img.shields.io/badge/RESUME-VIEW-00D9FF?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Resume"></a></p>
 
 ---
 
@@ -204,7 +188,7 @@ A collection of SQL coding challenges covering database creation, data manipulat
 
 # Education
 
-*Bachelor of Engineering in Computer Science*
+**Bachelor of Engineering in Computer Science**
 
 Chennai Institute of Technology
 
@@ -226,22 +210,10 @@ Chennai Institute of Technology
 
 # Connect With Me
 
-<p align="center">
-
-[![LINKEDIN](https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/suriya-u-s/)
-
-[![EMAIL](https://img.shields.io/badge/EMAIL-CONTACT-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:u.s.suriya98@gmail.com)
-
-[![GITHUB](https://img.shields.io/badge/GITHUB-FOLLOW-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Suriya-Data-Analyst)
-
-</p>
-
-<br>
+<p align="center"><a href="https://www.linkedin.com/in/suriya-u-s/" target="_blank"><img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>&nbsp;&nbsp;<a href="https://github.com/Suriya-Data-Analyst" target="_blank"><img src="https://img.shields.io/badge/GITHUB-FOLLOW-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>&nbsp;&nbsp;<a href="mailto:u.s.suriya98@gmail.com"><img src="https://img.shields.io/badge/EMAIL-CONTACT-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>&nbsp;&nbsp;<a href="./Suriya_Data_Analyst_Resume.pdf" target="_blank">
 
 ---
 
 <p align="center">
-
-<strong>Turning Data Into Meaningful Insights • Building Better Decisions</strong>
-
+  <strong>Turning Data Into Meaningful Insights • Building Better Decisions</strong>
 </p>
