@@ -110,7 +110,7 @@ I continuously strengthen my analytical and technical skills through practical p
 
 A comprehensive healthcare data analysis project focused on healthcare service utilization, insurance coverage, payer types, demographic patterns, regional healthcare trends, statistical analysis, and data visualization.
 
-*Tools:* Python, Pandas, NumPy, Matplotlib, Seaborn, Jupyter Notebook
+**Tools:** Python, Pandas, NumPy, Matplotlib, Seaborn, Jupyter Notebook
 
 <p align="center">
 
@@ -124,7 +124,7 @@ A comprehensive healthcare data analysis project focused on healthcare service u
 
 A healthcare data analysis project focused on identifying trends and patterns in patient admissions, hospital performance, medical conditions, billing, insurance providers, and healthcare costs.
 
-*Tools:* Microsoft Excel, Power Query, Power BI
+**Tools:** Microsoft Excel, Power Query, Power BI
 
 <p align="center">
 
@@ -138,7 +138,7 @@ A healthcare data analysis project focused on identifying trends and patterns in
 
 An e-commerce data analysis project focused on sales performance, customer purchasing patterns, product categories, regional performance, and business insights.
 
-*Tools:* Microsoft Excel, Power Query
+**Tools:** Microsoft Excel, Power Query
 
 <p align="center">
 
@@ -152,7 +152,7 @@ An e-commerce data analysis project focused on sales performance, customer purch
 
 A collection of Python coding challenges focused on data cleaning, preprocessing, missing-value handling, exploratory data analysis, visualization, and analytical problem solving.
 
-*Tools:* Python, Pandas, NumPy, Matplotlib, Seaborn, Jupyter Notebook
+**Tools:** Python, Pandas, NumPy, Matplotlib, Seaborn, Jupyter Notebook
 
 <p align="center">
 
@@ -166,7 +166,7 @@ A collection of Python coding challenges focused on data cleaning, preprocessing
 
 A collection of SQL coding challenges covering database creation, data manipulation, joins, subqueries, aggregations, CTEs, window functions, filtering, grouping, and analytical queries.
 
-*Tools:* MySQL, SQL
+**Tools:** MySQL, SQL
 
 <p align="center">
 
