@@ -216,7 +216,9 @@ Chennai Institute of Technology
 
 <p align="center">
 
-[![VIEW MY RESUME](https://img.shields.io/badge/VIEW_MY_RESUME-00B894?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](./Suriya-U-S-Resume.pdf)
+<a href="./Suriya_Data_Analyst_Resume.pdf" target="_blank">
+<img src="https://img.shields.io/badge/VIEW%20MY%20RESUME-00D9FF?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="View My Resume">
+</a>
 
 </p>
 
